@@ -70,7 +70,7 @@ resource "aws_iam_instance_profile" "ssm_profile" {
 
 # Launch Ubuntu EC2 instance
 resource "aws_instance" "ubuntu_instance" {
-  ami                         = "ami-031429d40e9a84bb7"  # Ubuntu 22.04 LTS (ap-southeast-1)
+  ami                         = "ami-0be9cb9f67c8dabd6"  # Ubuntu 22.04 LTS (ap-southeast-1)
   instance_type               = "t2.micro"
   key_name                    = "terrafrom"
   vpc_security_group_ids      = [aws_security_group.allow_ssh_http.id]
