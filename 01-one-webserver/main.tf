@@ -72,7 +72,7 @@ resource "aws_iam_instance_profile" "ssm_profile" {
 resource "aws_instance" "ubuntu_instance" {
   ami                         = "ami-0be9cb9f67c8dabd6"  # Ubuntu 22.04 LTS (ap-southeast-1)
   instance_type               = "t2.micro"
-  key_name                    = "terrafrom"
+  # key_name                    = "terrafrom"
   vpc_security_group_ids      = [aws_security_group.allow_ssh_http.id]
   associate_public_ip_address = true
   iam_instance_profile        = aws_iam_instance_profile.ssm_profile.name
